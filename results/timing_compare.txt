@@ -1,0 +1,5 @@
+Place and route result, xc7z020clg400-2, target 100 MHz
+module        WNS(ns)    TNS(ns)  failing  Fmax(MHz)   LUT    FF   DSP
+fir8           -3.486   -167.328       48       74.2     2    98     8
+fir8_pipe       5.277      0.000        0      211.7    35   135     8
+fir8_last       5.044      0.000        0      201.8    39   138     8

@@ -1,0 +1,19 @@
+==== Zynq FIR accelerator ====
+ARM 666 MHz, FPGA 100 MHz
+PASS  8 coefficients written and read back
+n = 100, ARM = 6 us
+  PASS  line by line: errors = 0, FPGA = 9 us (filter 4 + cache 4), speed = 0.74 x
+  PASS  whole cache : errors = 0, FPGA = 655 us (filter 4 + cache 650), speed = 0.01 x
+n = 1000, ARM = 62 us
+  PASS  line by line: errors = 0, FPGA = 33 us (filter 13 + cache 19), speed = 1.86 x
+  PASS  whole cache : errors = 0, FPGA = 407 us (filter 13 + cache 394), speed = 0.15 x
+n = 10000, ARM = 616 us
+  PASS  line by line: errors = 0, FPGA = 299 us (filter 103 + cache 195), speed = 2.05 x
+  PASS  whole cache : errors = 0, FPGA = 518 us (filter 104 + cache 414), speed = 1.18 x
+n = 100000, ARM = 6162 us
+  PASS  line by line: errors = 0, FPGA = 2868 us (filter 1008 + cache 1860), speed = 2.14 x
+  PASS  whole cache : errors = 0, FPGA = 1557 us (filter 1008 + cache 549), speed = 3.95 x
+n = 1000000, ARM = 61623 us
+  PASS  line by line: errors = 0, FPGA = 28129 us (filter 10057 + cache 18071), speed = 2.19 x
+  PASS  whole cache : errors = 0, FPGA = 10682 us (filter 10058 + cache 624), speed = 5.76 x
+==== done ====
