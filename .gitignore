@@ -1,0 +1,7 @@
+out/
+result.txt
+__pycache__/
+*.jou
+*.log
+.Xil/
+vivado*
